@@ -3,5 +3,61 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
 <BaseLayout title="Łukasz Sowa">
-  <p>Site coming soon.</p>
+  <div class="intro">
+    <div class="photo-placeholder"></div>
+    <div>
+      <h1>Łukasz Sowa</h1>
+      <p class="tagline">Managing Partner at <a href="https://www.iteratorshq.com" target="_blank" rel="noopener">Iterators</a>. Hands-on CTO. I bring order to your tech and make things ship.</p>
+    </div>
+  </div>
+
+  <p>
+    I run <a href="https://www.iteratorshq.com" target="_blank" rel="noopener">Iterators</a>, a 40+ person software house I co-founded in 2013, and I do hands-on CTO work for our clients. Right now I'm CTO at <a href="https://obi.app" target="_blank" rel="noopener">Obi</a>, a global mobility platform, where I lead technology strategy and engineering execution.
+  </p>
+
+  <p>
+    My strength is taking complex, ambiguous tech situations and turning them into something structured, planned, and delivered. Deep technical background (I still write code, read about engineering obsessively, and care about the craft) combined with the organizational skills to actually get things across the finish line. Clients tend to value that I'm equally comfortable in a codebase and in a boardroom.
+  </p>
+
+  <p>
+    I've been writing software professionally since 2007 — starting as a freelancer, through C#/.NET, low-level Linux kernel work, and eventually landing in the world of functional programming. I have strong opinions about technology but try to stay pragmatic about tool choices. I foster open source culture at Iterators and we maintain <a href="https://github.com/theiterators" target="_blank" rel="noopener">several libraries</a> used by the community.
+  </p>
+
+  <p>
+    Outside of tech, I explore the world of wine. I hold several wine education certificates, build indie projects about wine education (<a href="#">Cork Academy</a>), and <a href="https://www.instagram.com/luksow_com" target="_blank" rel="noopener">blog about wine tours on Instagram</a>. I enjoy a good party with good wine and interesting people.
+  </p>
+
+  <p>
+    If you're looking for someone to help you leverage technology — whether that's CTO-level leadership, high-level architecture, or getting your engineering team unstuck — <a href="mailto:contact@luksow.com">let's talk</a>.
+  </p>
 </BaseLayout>
+
+<style>
+  .intro {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+  }
+
+  .photo-placeholder {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: #e2e8f0;
+    flex-shrink: 0;
+  }
+
+  .tagline {
+    color: var(--color-text-secondary);
+    font-size: 1.05rem;
+    margin-bottom: 0;
+  }
+
+  @media (max-width: 480px) {
+    .intro {
+      flex-direction: column;
+      text-align: center;
+    }
+  }
+</style>
