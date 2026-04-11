@@ -4,7 +4,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
 <BaseLayout title="Łukasz Sowa">
   <div class="intro">
-    <div class="photo-placeholder"></div>
+    <img src="/photo.jpg" alt="Łukasz Sowa" class="photo" />
     <div>
       <h1>Łukasz Sowa</h1>
       <p class="tagline">Managing Partner at <a href="https://www.iteratorshq.com" target="_blank" rel="noopener">Iterators</a>. Hands-on CTO. I bring order to your tech and make things ship.</p>
@@ -12,7 +12,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
   </div>
 
   <p>
-    I run <a href="https://www.iteratorshq.com" target="_blank" rel="noopener">Iterators</a>, a 40+ person software house I co-founded in 2013, and I do hands-on CTO work for our clients. Right now I'm CTO at <a href="https://obi.app" target="_blank" rel="noopener">Obi</a>, a global mobility platform, where I lead technology strategy and engineering execution.
+    I run <a href="https://www.iteratorshq.com" target="_blank" rel="noopener">Iterators</a>, a software consulting company I co-founded in 2013, and I do hands-on CTO work for our clients. Right now I'm CTO at <a href="https://obi.app" target="_blank" rel="noopener">Obi</a>, a global mobility platform, where I lead technology strategy and engineering execution.
   </p>
 
   <p>
@@ -24,7 +24,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
   </p>
 
   <p>
-    Outside of tech, I explore the world of wine. I hold several wine education certificates, build indie projects about wine education (<a href="#">Cork Academy</a>), and <a href="https://www.instagram.com/luksow_com" target="_blank" rel="noopener">blog about wine tours on Instagram</a>. I enjoy a good party with good wine and interesting people.
+    Outside of tech, I explore the world of wine. I hold several wine education certificates, build indie projects about wine education (<a href="https://corkacademy.com" target="_blank" rel="noopener">Cork Academy</a>), and <a href="https://www.instagram.com/luksow_com" target="_blank" rel="noopener">blog about wine tours on Instagram</a>. I enjoy a good party with good wine and interesting people.
   </p>
 
   <p>
@@ -40,11 +40,11 @@ import BaseLayout from "../layouts/BaseLayout.astro";
     margin-bottom: 2rem;
   }
 
-  .photo-placeholder {
+  .photo {
     width: 120px;
     height: 120px;
     border-radius: 50%;
-    background: #e2e8f0;
+    object-fit: cover;
     flex-shrink: 0;
   }
 
