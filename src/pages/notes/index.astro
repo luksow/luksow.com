@@ -23,7 +23,7 @@ const notes = (await getCollection("notes")).sort(
             })}
           </span>
         </a>
-        <p class="note-description">{note.data.description}</p>
+        {note.data.description && <p class="note-description">{note.data.description}</p>}
       </li>
     ))}
   </ul>
